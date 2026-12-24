@@ -1,58 +1,61 @@
 # Nathaniel Corona
 
-### Computer Engineering Student | Linux | Systems Programming
+**Computer Engineering Student | Linux Systems | Embedded Software**
 
-I'm a Computer Engineering student at the University of Texas at El Paso (UTEP) interested in operating systems, embedded systems, software development, and computer architecture.
+I'm a Computer Engineering student at the University of Texas at El Paso (UTEP) focused on Linux systems engineering, embedded software, and computer architecture. My interests include cybersecurity, real-time computing, and artificial intelligence.
+
+## Featured Engineering Projects
+
+### HARMONICUS OS — Automated PA Calibration (Senior Design)
+A Debian-based real-time Linux platform for automated audio calibration.
+
+- Compiled and deployed a custom Linux 6.12 PREEMPT_RT kernel on dedicated x86-64 hardware.
+- Evaluated scheduling latency and CPU performance using cyclictest and sysbench.
+- Integrated MATLAB signal-processing workflows, USB audio hardware, and automated application startup.
+
+Repository currently private.
+
+### [MSP432 Seizure Detection and Emergency Response System](https://github.com/Amiibo940/msp432-seizure-detection-system)
+A dual-microcontroller educational prototype for simulated seizure detection and emergency response.
+
+- Register-level embedded C, ADC sampling, interrupts, and state-machine logic.
+- Bidirectional UART packet protocol with checksums, acknowledgments, heartbeat monitoring, and communication timeout detection.
+- LCD and seven-segment displays, configurable thresholds, and PWM-controlled alerts.
+
+### [MSP432 Artificial Pancreas](https://github.com/Amiibo940/msp432-artificial-pancreas)
+An educational embedded control prototype simulating glucose monitoring and insulin delivery.
+
+- Timer-driven ADC sampling and interrupt-driven UART communication.
+- PWM servo control, reservoir tracking, and threshold-based alarms.
+
+## Independent Development
+
+### [DiaOS — Linux From Scratch](https://github.com/Amiibo940/DiaOS)
+An ongoing project exploring the development of a lightweight, portable hardware diagnostics operating system.
+
+- Established a Debian build environment using QEMU/KVM.
+- Configured virtual networking, SSH, GPT partitions, and an EFI system partition.
+- Downloaded and verified Linux From Scratch source packages.
+
+**Status:** Build environment prepared; independent OS and diagnostic functionality are not yet complete.
 
 ## Technical Skills
 
-- **Languages:** C, C++, Python (learning), MATLAB, Verilog, SQL
-- **Operating Systems:** Linux, Debian, Arch Linux, CachyOS
-- **Embedded Systems:** MSP432, UART, ADC, PWM, interrupts
-- **Development Tools:** Git, GitHub, GCC, MATLAB
-- **Interests:** Linux kernel development, DevOps, backend development, digital signal processing
+| Area | Technologies |
+| --- | --- |
+| Programming | C, C++, MATLAB, Verilog, SQL; Python (developing proficiency) |
+| Linux | Debian, Arch Linux, kernel compilation, PREEMPT_RT, systemd, Bash |
+| Embedded systems | MSP432, UART, ADC, PWM, GPIO, interrupts |
+| Systems and networking | QEMU/KVM, SSH, TCP/IP fundamentals, UEFI, filesystems |
+| Development tools | Git, GitHub, GCC, Code Composer Studio, MATLAB |
+| Performance analysis | cyclictest, sysbench |
 
-## Featured Projects
+## Education and Professional Development
 
-### Automated PA Calibration System — Senior Design
-- Developing a Linux-based automated audio calibration system.
-- Implementing microphone frequency response analysis and digital signal processing.
-- Investigating real-time Linux kernels and system performance.
-- Integrating MATLAB with native C code through MEX.
+**University of Texas at El Paso — Computer Engineering**
 
-### Seizure Detection and Emergency Response System
-- Developed an embedded monitoring and response system using MSP432 microcontrollers.
-- Implemented sensor acquisition, UART communication, interrupts, and actuator control.
+Relevant coursework: Operating Systems, Computer Architecture, Microprocessors, Digital Systems, Artificial Intelligence, and Signals and Systems.
 
-### Artificial Pancreas System
-- Developed an embedded monitoring and pump-control prototype.
-- Implemented PWM, serial communication, and feedback mechanisms.
+- Preparing for CompTIA Linux+ (XK0-006).
+- Developing knowledge of Linux security, cybersecurity fundamentals, and AI applications.
 
-## Currently Learning
-
-- Linux kernel development
-- Backend development through Boot.dev
-- DevOps and system automation
-- Real-time operating systems
-
-## Education
-
-**University of Texas at El Paso**
-
-Computer Engineering
-
-
-## Boot.dev Progress
-<p align="left">
-  <img src="https://api.boot.dev/v1/users/public/94a9fa56-0330-4a3c-b6bf-02f9ad15fc77/thumbnail" alt="Boot.dev profile card" />
-</p>
-https://www.boot.dev/u/amiibo940
-
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian)
-![Arch](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux)
